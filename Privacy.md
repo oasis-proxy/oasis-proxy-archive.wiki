@@ -3,19 +3,20 @@
 OasisProxy is a browser proxy management extension. We highly respect your privacy and do not share any user data with anyone except for configuration synchronization. Below are the ways OasisProxy uses data:
 
 ## User Configuration
+
 User configuration includes several aspects:
 
 * Extension software configuration
 
-basic information related to the software, such as interface theme configuration, rule update configuration, etc.
+Basic information related to the software, such as interface theme configuration, rule update configuration, etc.
 
 * Proxy server configuration
 
-configuration of HTTP/HTTPS/SOCK4/SOCK5 proxy servers.
+Configuration of HTTP/HTTPS/SOCK4/SOCK5 proxy servers.
 
 * Policy mode configuration
 
-configuration of proxy service selection policies for domains and IPs, to send different requests to the correct proxy server according to user-configured rules.
+Configuration of proxy service selection policies for domains and IPs, to send different requests to the correct proxy server according to user-configured rules.
 
 Note: **OasisProxy extension does not implement any proxy protocol functions. It only helps users configure proxy server information and policy rule information in the browser.**
 

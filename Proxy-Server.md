@@ -15,11 +15,11 @@ Authentication is only support the HTTP/HTTPS proxy when you need. It seems that
 
 ## BypassList
 
-### HOST_PATTERN[:PORT]
+### HOST_PATTERN
 
 Match all hostnames that match the pattern HOST_PATTERN. A leading "." is interpreted as a "*.".
 
-Examples: foobar.com, *foobar.com, *.foobar.com, *foobar.com:99, x.*.y.com:99
+Examples: foobar.com, *foobar.com, *.foobar.com, *foobar.com, x.*.y.com
 
 Pattern | Matches | Does not match
 -- | -- | --
@@ -27,10 +27,6 @@ Pattern | Matches | Does not match
 "*.foobar.com" | "www.foobar.com" | "foobar.com"
 "foobar.com" | "foobar.com" | "www.foobar.com"
 "*foobar.com" | "foobar.com", "www.foobar.com", "foofoobar.com"
-
-### IP_LITERAL:PORT
-
-Examples: 127.0.0.1:8080, [::1]:80
 
 ### IP_LITERAL[/PREFIX_LENGTH_IN_BITS]
 
